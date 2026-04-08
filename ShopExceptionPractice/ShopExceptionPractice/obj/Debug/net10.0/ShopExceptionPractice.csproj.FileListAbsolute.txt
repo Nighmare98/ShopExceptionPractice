@@ -1,0 +1,14 @@
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\bin\Debug\net10.0\ShopExceptionPractice.exe
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\bin\Debug\net10.0\ShopExceptionPractice.deps.json
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\bin\Debug\net10.0\ShopExceptionPractice.runtimeconfig.json
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\bin\Debug\net10.0\ShopExceptionPractice.dll
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\bin\Debug\net10.0\ShopExceptionPractice.pdb
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.AssemblyInfoInputs.cache
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.AssemblyInfo.cs
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.csproj.CoreCompileInputs.cache
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.dll
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\refint\ShopExceptionPractice.dll
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.pdb
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ShopExceptionPractice.genruntimeconfig.cache
+D:\Users\is2212_oes\Downloads\ShopExceptionPractice\ShopExceptionPractice\obj\Debug\net10.0\ref\ShopExceptionPractice.dll
